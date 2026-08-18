@@ -1,0 +1,137 @@
+/* ===== CONTATO ===== */
+.contato-page {
+  font-family: "Poppins", sans-serif;
+}
+
+/* Hero */
+.contato-hero {
+  background: linear-gradient(90deg,#fffdfd,#f6f6f6);
+  padding: 36px 20px;
+  text-align: center;
+  border-radius: 6px;
+  margin: 20px auto;
+  max-width: 1200px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+}
+
+.contato-hero h2 {
+  color: #690d0d;
+  font-size: 2.1rem;
+  margin-bottom: 8px;
+}
+.contato-hero p { color: #555; }
+
+/* Wrapper */
+.contato-wrapper {
+  max-width: 1200px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  padding: 0 20px;
+}
+
+/* Left info */
+.contato-left {
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.contato-left h3 { color: #690d0d; margin-bottom: 12px; }
+.contato-left .info p { color: #333; margin-bottom: 10px; font-size: 0.98rem; }
+.contato-left .info a { color: #690d0d; text-decoration: none; font-weight: 600; }
+
+.acoes { margin-top: 18px; display:flex; flex-direction:column; gap:10px; }
+.btn-whatsapp, .btn-mapa {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 14px;
+  border-radius:8px;
+  text-decoration:none;
+  color:#fff;
+  font-weight:600;
+}
+.btn-whatsapp { background:#25D366; }
+.btn-mapa { background:#8a8080; }
+
+/* Socials */
+.socials { margin-top:18px; display:flex; gap:12px; }
+.socials a { font-size:1.3rem; color:#5f09af; }
+
+/* Right form */
+.contato-right {
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.contato-right h3 { color: #690d0d; margin-bottom: 12px; }
+.form-row { margin-bottom: 12px; display:flex; flex-direction:column; gap:6px; }
+.form-row label { font-size:0.95rem; color:#333; }
+.form-row input, .form-row select, .form-row textarea {
+  padding: 10px 12px;
+  border: 1px solid #e3e3e3;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  outline: none;
+}
+.form-row input:focus, .form-row select:focus, .form-row textarea:focus {
+  border-color: #690d0d;
+  box-shadow: 0 0 0 3px rgba(105,13,13,0.06);
+}
+
+.form-actions { display:flex; gap:12px; align-items:center; margin-top:8px; }
+.btn-primary {
+  background: #690d0d;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn-secondary {
+  background: #f0f0f0;
+  color: #333;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* feedback */
+.form-msg { margin-top:12px; color:#1b7a1b; }
+
+/* Responsivo */
+@media (max-width: 900px) {
+  .contato-wrapper { grid-template-columns: 1fr; padding: 0 14px; }
+}
+@media (max-width: 480px) {
+  .contato-hero h2 {
+    font-size: 1.6rem;
+  }
+
+  .contato-hero p {
+    font-size: 0.95rem;
+  }
+
+  .contato-left, .contato-right {
+    padding: 18px;
+  }
+
+  .btn-whatsapp, .btn-mapa {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+  }
+
+  .form-row input, 
+  .form-row select, 
+  .form-row textarea {
+    font-size: 0.9rem;
+    padding: 8px 10px;
+  }
+}

@@ -1,0 +1,490 @@
+/* ===== IMPORTS E RESET ===== */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+/* ===== HEADER ===== */
+header {
+  margin-top: 4px;
+  background: rgba(249, 249, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.logo {
+  text-align: center;
+  flex: 1;
+}
+
+.logo h1 {
+  color: #141313e0;
+  font-size: 5.8em;
+  letter-spacing: 2px;
+  font-family: "Bebas Neue", sans-serif;
+  text-shadow: 2px 3px 5px rgba(0, 0, 0, 0.945);
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+.logo h1:hover {
+  transform: scale(1.05);
+  text-shadow: 3px 4px 8px rgba(0, 0, 0, 0.7);
+}
+
+.logo h2 {
+  color: #000;
+  font-size: 1rem;
+  margin-top: -10px;
+}
+
+
+/* ===== NAV ===== */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+nav a {
+  color: #361313;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ffcc00;
+}
+
+
+/* ===== IMAGEM PRINCIPAL ===== */
+
+.imgFundo {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+
+  border-radius: 4px;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 10px 0;
+}
+
+/* 
+   A imagem ocupa o espaço disponível,
+   mas nunca é cortada ou deformada.
+*/
+.imgFundo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+
+/* ===== TEXTO SOBRE A IMAGEM ===== */
+
+.imgFundo .overlay {
+  position: absolute;
+
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #222;
+  text-align: center;
+
+  z-index: 2;
+
+  padding: 0 20px;
+}
+
+.imgFundo .overlay h2 {
+  font-size: 2.8em;
+  margin-bottom: 10px;
+}
+
+.imgFundo .overlay p {
+  font-size: 1.3em;
+  color: #030303;
+}
+
+
+/* ===== DESTAQUES ===== */
+
+.destaques {
+  padding: 10px;
+  text-align: center;
+  background-color: #fffafa;
+  border-radius: 4px;
+  margin-bottom: 0.5%;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+}
+
+.container-destaques {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 15px;
+
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.box {
+  background: #fff;
+  border-radius: 4px;
+  padding: 2% 5%;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+.box h3 {
+  color: #690d0d;
+  font-size: 2em;
+}
+
+.box p {
+  color: #555;
+  font-size: 1em;
+  text-align: justify;
+  margin-top: 10px;
+  line-height: 1.5em;
+}
+
+
+/* ===== IMAGENS DOS BOXES ===== */
+
+.box.box-imagens {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.box img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 8px;
+
+  filter:
+    contrast(130%)
+    saturate(100%)
+    brightness(110%)
+    grayscale(40%);
+
+  transition: 0.3s ease;
+}
+
+.box img:hover {
+  filter:
+    contrast(140%)
+    saturate(140%)
+    brightness(110%);
+}
+
+
+/* ===== SUBFOOTER ===== */
+
+.subfooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: 40px;
+
+  padding: 25px 20px;
+
+  background: #f5f5f5;
+
+  border-top: 1px solid #ddd;
+
+  flex-wrap: wrap;
+
+  box-shadow:
+    inset 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+
+/* ===== CONTATOS ===== */
+
+.subfooter .contatos {
+  flex: 1;
+  min-width: 260px;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+
+  max-width: 400px;
+}
+
+.subfooter .contatos p {
+  margin: 8px 0;
+
+  font-size: 15px;
+
+  display: flex;
+  flex-wrap: wrap;
+
+  align-items: flex-start;
+
+  gap: 6px;
+
+  color: #444;
+}
+
+.subfooter .contatos i {
+  font-size: 1.3em;
+  color: #31037a;
+
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.subfooter .contatos i:hover {
+  color: #ffcc00;
+  transform: scale(1.1);
+}
+
+.subfooter .contatos a {
+  color: #333;
+  text-decoration: none;
+
+  word-break: break-all;
+
+  transition: color 0.3s ease;
+}
+
+.subfooter .contatos a:hover {
+  color: #ff6600;
+}
+
+
+/* ===== REDES SOCIAIS ===== */
+
+.subfooter .redes {
+  display: flex;
+
+  gap: 25px;
+
+  flex: 1;
+
+  justify-content: flex-end;
+
+  min-width: 260px;
+
+  flex-wrap: wrap;
+
+  align-items: center;
+}
+
+.subfooter .rede {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+}
+
+.subfooter .rede p {
+  color: #1b1a1a;
+
+  font-size: 0.95em;
+
+  font-weight: 600;
+
+  margin-bottom: 6px;
+
+  letter-spacing: 0.5px;
+}
+
+.subfooter .rede a {
+  font-size: 2em;
+
+  transition:
+    transform 0.3s ease,
+    filter 0.3s ease;
+}
+
+.subfooter .rede a .fa-instagram {
+  color: #E4405F;
+}
+
+.subfooter .rede a .fa-facebook-f {
+  color: #1877F2;
+}
+
+.subfooter .rede a .fa-whatsapp {
+  color: #25D366;
+}
+
+.subfooter .rede a:hover {
+  transform: scale(1.2);
+  filter: brightness(1.3);
+}
+
+
+/* ===== FOOTER ===== */
+
+footer {
+  background: #1a1a1a;
+
+  color: #ebe1e1;
+
+  text-align: center;
+
+  padding: 20px;
+
+  font-size: 0.9em;
+
+  border-top: 1px solid #333;
+
+  border-radius: 0 0 4px 4px;
+}
+
+
+/* ===== ANIMAÇÃO DAS SEÇÕES ===== */
+
+section {
+  opacity: 0;
+
+  transform: translateY(20px);
+
+  animation: aparecer 0.6s ease forwards;
+}
+
+@keyframes aparecer {
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+
+/* ===== RESPONSIVO 1024px ===== */
+
+@media (max-width: 1024px) {
+
+  header {
+    flex-direction: column;
+
+    padding: 20px;
+
+    text-align: center;
+  }
+
+  .logo h1 {
+    font-size: 4em;
+  }
+
+  nav ul {
+    gap: 15px;
+  }
+}
+
+
+/* ===== RESPONSIVO 768px ===== */
+
+@media (max-width: 768px) {
+
+  .logo h1 {
+    font-size: 3em;
+  }
+
+  .container-destaques {
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+  }
+
+  .subfooter {
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 30px 20px;
+  }
+
+  .subfooter .redes {
+    justify-content: center;
+
+    gap: 20px;
+
+    margin-top: 20px;
+  }
+}
+
+
+/* ===== RESPONSIVO 700px ===== */
+
+@media (max-width: 700px) {
+
+  .subfooter {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .subfooter .redes {
+    justify-content: flex-start;
+  }
+}
+
+
+/* ===== RESPONSIVO 480px ===== */
+
+@media (max-width: 480px) {
+
+  .logo h1 {
+    font-size: 2.4em;
+  }
+
+  .imgFundo .overlay h2 {
+    font-size: 1.8em;
+  }
+
+  .imgFundo .overlay p {
+    font-size: 1em;
+  }
+
+  .subfooter .contatos p {
+    font-size: 0.9em;
+  }
+}

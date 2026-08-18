@@ -1,0 +1,202 @@
+/* ===== DESTAQUES ===== */
+
+.destaques {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+/* ===== TÍTULO ===== */
+
+.destaques-titulo {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.destaques-titulo span {
+  font-size: 13px;
+  font-weight: bold;
+  color: #2e6b50;
+  letter-spacing: 2px;
+}
+
+.destaques-titulo h2 {
+  margin: 8px 0;
+  font-size: 34px;
+  color: #333;
+}
+
+.destaques-titulo p {
+  color: #777;
+  font-size: 15px;
+}
+
+/* ===== CONTAINER ===== */
+
+.destaques-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* ===== CARD ===== */
+
+.destaque-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  transition: 0.3s;
+}
+
+.destaque-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+}
+
+/* ===== IMAGEM ===== */
+
+.destaque-imagem {
+  position: relative;
+  height: 250px;
+}
+
+.destaque-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== ETIQUETAS ===== */
+
+.badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+
+  background: #2e6b50;
+  color: white;
+
+  padding: 7px 12px;
+  border-radius: 5px;
+
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.finalidade {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+
+  background: white;
+  color: #333;
+
+  padding: 7px 12px;
+  border-radius: 5px;
+
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* ===== INFORMAÇÕES ===== */
+
+.destaque-info {
+  padding: 20px;
+}
+
+.destaque-info .tipo {
+  color: #2e6b50;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.destaque-info h3 {
+  margin: 7px 0;
+  font-size: 21px;
+  color: #333;
+}
+
+.destaque-info .localizacao {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+/* ===== DETALHES ===== */
+
+.destaque-detalhes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #555;
+  font-size: 13px;
+}
+
+.destaque-detalhes span {
+  white-space: nowrap;
+}
+
+/* ===== RODAPÉ DO CARD ===== */
+
+.destaque-rodape {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: 22px;
+  padding-top: 18px;
+
+  border-top: 1px solid #eee;
+}
+
+.destaque-rodape strong {
+  font-size: 20px;
+  color: #2e6b50;
+}
+
+.destaque-rodape a {
+  text-decoration: none;
+  background: #2e6b50;
+  color: white;
+
+  padding: 10px 14px;
+  border-radius: 6px;
+
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.destaque-rodape a:hover {
+  background: #24563f;
+}
+
+/* ===== TABLET ===== */
+
+@media (max-width: 900px) {
+
+  .destaques-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+/* ===== CELULAR ===== */
+
+@media (max-width: 600px) {
+
+  .destaques {
+    margin: 40px auto;
+  }
+
+  .destaques-titulo h2 {
+    font-size: 28px;
+  }
+
+  .destaques-container {
+    grid-template-columns: 1fr;
+  }
+
+}
